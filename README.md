@@ -1,18 +1,10 @@
 # GenRubric: Self-Evolving Rubric Generation for Scalable LLM Evaluation
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2608.29856">
-    <img src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv" alt="Paper">
-  </a>
-  <a href="https://huggingface.co/chenyifan0929/GenRubric-4B">
-    <img src="https://img.shields.io/badge/Model-4B-yellow?logo=huggingface" alt="GenRubric-4B">
-  </a>
-  <a href="https://huggingface.co/chenyifan0929/GenRubric-8B">
-    <img src="https://img.shields.io/badge/Model-8B-yellow?logo=huggingface" alt="GenRubric-8B">
-  </a>
-  <a href="https://huggingface.co/chenyifan0929/GenRubric-14B">
-    <img src="https://img.shields.io/badge/Model-14B-yellow?logo=huggingface" alt="GenRubric-14B">
-  </a>
+  <a href="https://arxiv.org/abs/2608.29856"><img src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv" alt="Paper"></a>
+  <a href="https://huggingface.co/chenyifan0929/GenRubric-4B"><img src="https://img.shields.io/badge/Model-GenRubric--4B-yellow?logo=huggingface" alt="GenRubric-4B"></a>
+  <a href="https://huggingface.co/chenyifan0929/GenRubric-8B"><img src="https://img.shields.io/badge/Model-GenRubric--8B-yellow?logo=huggingface" alt="GenRubric-8B"></a>
+  <a href="https://huggingface.co/chenyifan0929/GenRubric-14B"><img src="https://img.shields.io/badge/Model-GenRubric--14B-yellow?logo=huggingface" alt="GenRubric-14B"></a>
 </p>
 
 <p align="center">
