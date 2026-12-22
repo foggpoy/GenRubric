@@ -15,6 +15,11 @@
 
 **GenRubric** is a family of models for **query-specific rubric generation**, designed to support scalable and fine-grained evaluation of large language models on open-ended tasks. Instead of relying on manually constructed rubrics or additional human annotations, GenRubric improves rubric generation through **self-evolution**. Experiments across multiple domains show that GenRubric generates rubrics whose induced evaluations better align with expert-written rubrics, while also generalizing well to domains not seen during training.
 
+## Acknowledgements
+
+Our training implementation is based on [verl](https://github.com/verl-project/verl).
+We sincerely thank the authors and contributors for open-sourcing their work.
+
 ## Citation
 
 If you find GenRubric useful in your research, please consider citing our paper:
